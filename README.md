@@ -1,6 +1,12 @@
 # Mohammad Abu Lebda
 
-I build web tools for repetitive tasks, especially when I'm working with images and files.
+I build small tools that save people repetitive work: with images, files, and the codes on their screen. Each one starts as a problem I kept solving by hand.
+
+## Screen Scan
+
+Read a QR code or barcode that is already on your screen, from a WhatsApp image, a PDF or a video, without a phone. Press Ctrl+Alt+Q, drag over the code, and the result is copied. Wi-Fi codes show the network and password, and links show their domain before you open them. Works offline, in English and Arabic.
+
+[Download for Windows](https://github.com/mohammadabulebda00/screen-scan/releases/latest) · [View the source](https://github.com/mohammadabulebda00/screen-scan)
 
 ## Photo Prep
 
