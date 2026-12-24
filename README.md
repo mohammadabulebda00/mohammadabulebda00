@@ -1,6 +1,12 @@
 # Mohammad Abu Lebda
 
-I build small tools that save people repetitive work: with images, files, and the codes on their screen. Each one starts as a problem I kept solving by hand.
+I build small tools that save people repetitive work and searching: in their files, their images, and the codes on their screen. Each one starts as a problem I kept solving by hand.
+
+## Dawwer · دوّر
+
+Find any file by the words inside it. Type a word you remember from a contract, a bill or a certificate, and Dawwer shows every file that contains it, with the sentence and the page. It reads PDF, Word, Excel and PowerPoint, and also scanned pages and photos. It understands Arabic spelling, so «احمد» finds «أحمد». Works offline.
+
+[Download for Windows](https://github.com/mohammadabulebda00/dawwer/releases/latest) · [View the source](https://github.com/mohammadabulebda00/dawwer)
 
 ## Screen Scan
 
