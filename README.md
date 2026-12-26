@@ -1,6 +1,12 @@
 # Mohammad Abu Lebda
 
-I build small tools that save people repetitive work and searching: in their files, their images, and the codes on their screen. Each one starts as a problem I kept solving by hand.
+I build small tools that save people repetitive work and searching: in their websites, their files, their images, and the codes on their screen. Each one starts as a problem I kept solving by hand.
+
+## looksgood
+
+Your AI coding agent says the page looks good. looksgood makes it prove it. It opens your site on a phone, a tablet and a desktop in a real browser and finds what is broken: text running off the screen, text on top of text, faint colours, buttons too small to tap, broken links and images. Each issue comes with a marked screenshot, so the agent can fix it and check again. Works with Claude Code, Codex, Cursor and other agents, or on its own as a Windows app.
+
+[Download for Windows](https://github.com/mohammadabulebda00/looksgood/releases/latest) · [View the source](https://github.com/mohammadabulebda00/looksgood)
 
 ## Dawwer · دوّر
 
